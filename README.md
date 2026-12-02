@@ -56,14 +56,19 @@ two-phase 1.0.0: 564,967; previous entry v3: 719,562 on practice).
 | set | score | avg moves |
 | --- | --- | --- |
 | practice (kit) | 742,238 | 18.10 |
-| s1 (generated) | — | — |
-| s2 (generated) | — | — |
-| s3 (generated) | — | — |
-| v4a-a (generated) | — | — |
-| v4a-b (generated) | — | — |
+| s1 (generated) | 746,065 | 18.20 |
+| s2 (generated) | 723,350 | 18.90 |
+| s3 (generated) | 720,092 | 19.00 |
+| set-a (generated) | 739,645 | 18.70 |
+| set-b (generated) | 787,300 | 18.10 |
+| v4a-a (generated) | 760,153 | 18.10 |
+| v4a-b (generated) | 741,703 | 18.30 |
 
-One run takes ~37 s of CPU time, well inside the 60-second wall budget; two
-runs write byte-identical solutions (deterministic).
+Mean over the 8 sets: 745,068 (avg 18.44 moves). On the four sets the previous
+entry v3 was also measured on (practice, s1–s3), v4a scores 732,936 against
+v3's 723,570. Two cubes on set-b are solved at or under par (1,000 points
+each). One run takes ~30 s of CPU time (table build ~2 s), well inside the
+60-second wall budget; two runs write byte-identical solutions (deterministic).
 
 ## Files
 
